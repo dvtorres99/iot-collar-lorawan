@@ -1,0 +1,63 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\MONITOREO_BOVINOS\Project Outputs for MONITOREO_BOVINOS\Pick Place for PCB3.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       02/06/26
+Time:       18:27
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description"
+"U","LIS2DW12TR","TopLayer","LGA12R50P4X4_200X200X70","92.2020","43.0530","180","Accelerometer X, Y, Z Axis ±2g, 4g, 8g, 16g 400Hz 12-LGA _2x2_"
+"U4","TPS7A0233PDQNR","TopLayer","IC_TPS7A0233PDQNR","88.5900","50.4680","90","200mA, nanopower-IQ (25 nA), low-dropout (LDO) voltage regulator with enable"
+"U3","MAX17048G+T10","TopLayer","SON50P200X200X80-9N","95.2500","50.2920","0","3µA 1-Cell/2-Cell Fuel Gauge with ModelGauge"
+"U2","MAX-M10S-00B","TopLayer","XCVR_MAX-M10S-00B","107.5690","24.3840","0",""
+"U1","STM32U073CBT6","TopLayer","LQFP48_STM","102.7430","42.5450","90","Ultra-low-power Arm Cortex-M0+ MCU with 128 Kbytes of Flash memory, LCD, USB, 56 MHz CPU"
+"S5","TS-1088-AR02016","TopLayer","SW_TS-1088-AR02016","112.0140","31.2420","180","50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+"S4","","TopLayer","SW_TS-1088-AR02016","85.3440","15.6210","180","50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+"S3","","TopLayer","SW_TS-1088-AR02016","112.0140","38.1000","180","50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+"S2","","TopLayer","SW_TS-1088-AR02016","85.3440","19.1770","0","50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+"S1","","TopLayer","SW_TS-1088-AR02016","112.0140","34.6710","180","50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+"R9","10","TopLayer","RESC1005X40","115.5700","24.3840","180","10 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+"R8","10K","TopLayer","RESC2012X60N","95.2500","45.9740","0","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R7","10K","TopLayer","RESC2012X60N","95.2500","47.8790","0","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R6","10K","TopLayer","RESC2012X60N","90.8050","17.6530","0","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R5","10K","TopLayer","RESC2012X60N","113.2840","42.6720","180","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R4","1K","TopLayer","RESC2012X60N","105.5370","35.0520","90","1 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R3","10K","TopLayer","RESC2012X60N","109.2200","42.6720","90","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R2","10K","TopLayer","RESC2012X60N","90.8050","19.6850","180","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"R1","10K","TopLayer","RESC2012X60N","107.9500","32.1310","90","10 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Moisture Resistant Thick Film"
+"L1","2.66","TopLayer","INDC1005X60N","117.2210","21.0820","180","LQW15 Series 0402 27 nH ±2 % 280 mA 520 mOhm SMT Unshielded Wirewound Inductor"
+"J1","U.FL-R-SMT-1(80)","TopLayer","HIROSE_U.FL-R-SMT-1(80)","117.0940","18.1615","180","U.FL (UMCC) Connector Receptacle, Male Pin 50 Ohms Surface Mount Solder"
+"H4","PZ2.54R-1X4P-H25","TopLayer","HDR-TH_4P-P2.54-H-M-W10.0","85.0900","44.5771","270",""
+"H3","PZ2.54R-1X4P-H25","TopLayer","HDR-TH_4P-P2.54-H-M-W10.0","102.9971","53.3400","180",""
+"H2","PH2.54-1X2P-H25","TopLayer","HDR-TH_2P-P2.54-V-M-4","84.9630","54.6100","180",""
+"H1","PH2.54-1X2P-H25","TopLayer","HDR-TH_2P-P2.54-V-M-4","91.6940","54.6100","0",""
+"D2","PESD0402-140","TopLayer","DIO_PESD0402-140","115.5700","20.4470","90","40V Clamp - Ipp Tvs Diode Surface Mount 0402"
+"D1","LTST-C170KGKT","TopLayer","DIOC200X125X110","105.5370","31.7500","90","Green 571nm LED Indication - Discrete 2V 0805 (2012 Metric)"
+"C22","10nF","TopLayer","CAPC2013X110N","116.3320","22.7330","0","10000 pF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric)"
+"C21","100nF","TopLayer","CAPC2012X135N","90.6780","40.1320","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C20","10uF","TopLayer","CAPC2012X145N","87.8840","42.7990","270","SMD capacitor X5R(EIA) with capacitance 10uF Tol.10%. Rated voltage 50Vdc 85C"
+"C19","100nF","TopLayer","CAPC2012X135N","89.9160","42.7990","90","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C18","100nF","TopLayer","CAPC2012X135N","102.3620","35.1790","90","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C17","100nF","TopLayer","CAPC2012X135N","100.3300","35.1790","90","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C16","100nF","TopLayer","CAPC2012X135N","102.3620","31.7500","270","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C15","100nF","TopLayer","CAPC2012X135N","100.3300","31.7500","270","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C14","100nF","TopLayer","CAPC2012X135N","89.1540","46.1010","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C13","100nF","TopLayer","CAPC2012X135N","83.3120","52.0700","180","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C12","10uF","TopLayer","CAPC2012X145N","109.8550","51.6890","180","SMD capacitor X5R(EIA) with capacitance 10uF Tol.10%. Rated voltage 50Vdc 85C"
+"C11","100nF","TopLayer","CAPC2012X135N","109.8550","49.6570","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C10","100nF","TopLayer","CAPC2012X135N","109.8550","47.7520","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C9","100nF","TopLayer","CAPC2012X135N","109.8550","45.8470","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C8","100nF","TopLayer","CAPC2012X135N","98.2980","20.0660","180","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C7","100nF","TopLayer","CAPC2012X135N","98.2980","18.1610","180","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C6","1uF","TopLayer","CAPC2012X135N","89.1540","48.0060","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C5","1uF","TopLayer","CAPC2012X135N","86.2330","51.1810","270","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C4","100nF","TopLayer","CAPC2012X135N","91.3130","50.9530","270","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C3","100nF","TopLayer","CAPC2012X135N","90.8050","15.6210","0","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C2","100nF","TopLayer","CAPC2012X135N","113.2840","40.7670","180","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"C1","100nF","TopLayer","CAPC2012X135N","98.2980","16.2560","180","SMD Capacitor X7R(EIA) with Capacitance: 1.0uF Tol. 10%. Rated Voltage: 50Vdc"
+"U5","RAK3172","TopLayer","XCVR_RAK3172","90.2970","29.9720","0","RAK3172 is a low-power long-range transceiver module based on the STM32WLE5CC chip. It provides an easy-to-use, small-size, low-power solution for long range wireless data applications"
